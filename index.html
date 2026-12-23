@@ -4,21 +4,21 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<title>Ezzy. Interview practice and resume reviews that push back</title>
-  <meta name="description" content="Mock interviews, resume reviews and fit checks, built by recruiters and hiring managers. Every note ties back to your resume and your answers. Try it free." />
+<title>Ezzy | Your personal AI career coach</title>
+  <meta name="description" content="Discover strengths you may have overlooked. Ezzy remembers your experience to help you improve your resume, find roles and practice interviews." />
   <link rel="canonical" href="https://meetezzy.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Ezzy" />
   <meta property="og:url" content="https://meetezzy.com/" />
-  <meta property="og:title" content="Ezzy. Interview practice and resume reviews that push back" />
-  <meta property="og:description" content="Mock interviews, resume reviews and fit checks, built by recruiters and hiring managers. Every note ties back to your resume and your answers. Try it free." />
+  <meta property="og:title" content="Ezzy | Your personal AI career coach" />
+  <meta property="og:description" content="Discover strengths you may have overlooked. Ezzy remembers your experience to help you improve your resume, find roles and practice interviews." />
   <meta property="og:image" content="https://meetezzy.com/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Ezzy. Interview practice and resume reviews that push back. meetezzy.com" />
+  <meta property="og:image:alt" content="Ezzy | Your personal AI career coach. meetezzy.com" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Ezzy. Interview practice and resume reviews that push back" />
-  <meta name="twitter:description" content="Mock interviews, resume reviews and fit checks, built by recruiters and hiring managers. Try it free." />
+  <meta name="twitter:title" content="Ezzy | Your personal AI career coach" />
+  <meta name="twitter:description" content="Discover strengths you may have overlooked. Ezzy remembers your experience to help you improve your resume, find roles and practice interviews." />
   <meta name="twitter:image" content="https://meetezzy.com/og-image.png" />
   <script type="application/ld+json">
   {
@@ -28,7 +28,7 @@
     "url": "https://meetezzy.com/",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web",
-    "description": "Mock interviews, resume reviews and fit checks, built by recruiters and hiring managers. Every note ties back to your resume and your answers.",
+    "description": "Discover strengths you may have overlooked. Ezzy remembers your experience to help you improve your resume, find roles and practice interviews.",
     "offers": [
       {"@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD"},
       {"@type": "Offer", "name": "Resume Review", "price": "9.99", "priceCurrency": "USD"},
@@ -38,1014 +38,203 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg-page: #FFFFFF;
-      --dark: #000000;
-      --accent: #F26B5E;
-      --tint: #FCEAE6;
-      --mid: #F5C4B3;
-      --cool-gray: #FFFFFF;
-      --text: #000000;
-      --muted: #666666;
-      --border: #E5E5E5;
-    }
-
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      font-family: Inter, system-ui, -apple-system, sans-serif;
-      background: var(--bg-page);
-      color: var(--text);
-      font-size: 16px;
-      line-height: 1.5;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a { color: inherit; text-decoration: none; }
-
-    .display {
-      font-family: "Bebas Neue", Impact, sans-serif;
-      font-weight: 400;
-      letter-spacing: 0.02em;
-    }
-
-    /* Logo */
-    .logo {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .logo-mark {
-      width: 85px;
-      height: 85px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .logo-mark svg {
-      width: 85px;
-      height: 85px;
-    }
-
-    /* Floating big Ezzy in hero */
-    .ezzy-big {
-      position: absolute;
-      top: 20px;
-      left: -100px;
-      z-index: 5;
-      transform: rotate(-10deg);
-      filter: drop-shadow(0 8px 24px rgba(242, 107, 94, 0.25));
-    }
-    .ezzy-avatar {
-      flex-shrink: 0;
-      align-self: flex-start;
-      margin-right: 8px;
-      margin-top: 2px;
-    }
-    .msg-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 0;
-    }
-    .hero-right {
-      position: relative;
-    }
-
-    .logo-text {
-      font-weight: 700;
-      font-size: 28px;
-      color: var(--text);
-    }
-
-    .logo--footer .logo-text {
-      color: #fff;
-    }
-
-    .logo--footer .logo-mark {
-      background: transparent;
-      border: none;
-    }
-
-    /* Nav */
-    .nav {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: #fff;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav-inner {
-      max-width: none;
-      margin: 0;
-      padding: 12px 24px 12px 16px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-    }
-
-    .nav-links a:not(.btn-nav) {
-      font-size: 14px;
-      font-weight: 500;
-      color: var(--muted);
-      transition: color 0.2s;
-    }
-
-    .nav-links a:not(.btn-nav):hover {
-      color: var(--text);
-    }
-
-    .btn-nav {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 10px 18px;
-      background: var(--accent);
-      color: #fff !important;
-      font-size: 14px;
-      font-weight: 600;
-      border-radius: 8px;
-      transition: background 0.2s, transform 0.15s;
-    }
-
-    .btn-nav:hover {
-      background: #D9554A;
-      transform: translateY(-1px);
-    }
-
-    /* Hero */
-    .hero {
-      display: grid;
-      grid-template-columns: minmax(auto, 580px) minmax(auto, 620px);
-      gap: 48px;
-      justify-content: center;
-      min-height: min(560px, calc(100vh - 73px));
-      align-items: center;
-      padding: 0 32px;
-    }
-
-    .hero-left {
-      padding: 56px 0;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
-
-    .eyebrow-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      align-self: flex-start;
-      padding: 0;
-      background: transparent;
-      border-radius: 0;
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 0.06em;
-      color: var(--dark);
-      text-transform: uppercase;
-      margin-bottom: 24px;
-    }
-
-    .eyebrow-pill .dot {
-      display: none;
-    }
-
-    .hero h1 {
-      font-size: 72px;
-      line-height: 1.02;
-      color: var(--text);
-      margin-bottom: 20px;
-    }
-
-    .hero-sub {
-      font-size: 15px;
-      color: var(--muted);
-      max-width: 440px;
-      margin-bottom: 32px;
-    }
-
-    .hero-ctas {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 36px;
-    }
-
-    .btn-primary {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 14px 22px;
-      background: var(--accent);
-      color: #fff;
-      font-size: 14px;
-      font-weight: 600;
-      border-radius: 8px;
-      border: none;
-      cursor: pointer;
-      transition: background 0.2s, transform 0.15s;
-    }
-
-    .btn-primary:hover {
-      background: #D9554A;
-      transform: translateY(-1px);
-    }
-
-    .btn-outline {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 14px 22px;
-      background: transparent;
-      color: var(--text);
-      font-size: 14px;
-      font-weight: 600;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      cursor: pointer;
-      transition: border-color 0.2s, background 0.2s;
-    }
-
-    .btn-outline:hover {
-      border-color: var(--accent);
-      background: var(--tint);
-    }
-
-    .stat-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .stat-pill {
-      padding: 8px 14px;
-      background: var(--tint);
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: 500;
-      color: var(--dark);
-    }
-
-    .hero-right {
-      padding: 40px 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .chat-float {
-      width: 100%;
-      max-width: 620px;
-      animation: floatY 4s ease-in-out infinite;
-    }
-
-    @keyframes floatY {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-5px); }
-    }
-
-    .chat-card {
-      background: #fff;
-      border-radius: 16px;
-      border: 1px solid var(--border);
-      box-shadow: 0 24px 48px rgba(30, 58, 110, 0.09), 0 8px 16px rgba(26, 34, 51, 0.04);
-      overflow: hidden;
-    }
-
-    .chat-header {
-      background: #FFFFFF;
-      color: #000000;
-      padding: 16px 20px;
-      border-bottom: 0.5px solid #E5E5E5;
-      font-size: 13px;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-    }
-
-    .chat-body {
-      padding: 20px 18px 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      min-height: 280px;
-    }
-
-    .msg {
-      max-width: 92%;
-      padding: 12px 14px;
-      border-radius: 12px;
-      font-size: 13px;
-      line-height: 1.45;
-      opacity: 0;
-      transform: translateY(8px);
-      animation: msgIn 0.45s ease forwards;
-    }
-
-    @keyframes msgIn {
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    .msg--user {
-      align-self: flex-end;
-      background: #000000;
-      color: #FFFFFF;
-      border: 1px solid #000000;
-    }
-
-    .msg--scout {
-      align-self: flex-start;
-      background: var(--dark);
-      color: #fff;
-    }
-
-    .msg--1 { animation-delay: 0s; }
-    .msg--3 { animation-delay: 2900ms; }
-
-    .scout-block {
-      opacity: 0;
-      transform: translateY(8px);
-      animation: msgIn 0.45s ease forwards;
-      animation-delay: 300ms;
-      align-self: flex-start;
-      max-width: 92%;
-    }
-
-    .typing-row {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      padding: 12px 16px;
-      background: var(--dark);
-      border-radius: 12px;
-      width: fit-content;
-      margin-bottom: 8px;
-      max-height: 48px;
-      overflow: hidden;
-    }
-
-    .typing-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--mid);
-      animation: bounce 1.2s ease-in-out infinite;
-    }
-
-    .typing-dot:nth-child(2) { animation-delay: 0.15s; }
-    .typing-dot:nth-child(3) { animation-delay: 0.3s; }
-
-    @keyframes bounce {
-      0%, 60%, 100% { transform: translateY(0); opacity: 0.4; }
-      30% { transform: translateY(-4px); opacity: 1; }
-    }
-
-    .scout-reply {
-      padding: 12px 14px;
-      border-radius: 12px;
-      font-size: 13px;
-      line-height: 1.45;
-      background: #FCEAE6;
-      color: #000000;
-      opacity: 0;
-      transform: translateY(6px);
-      animation: scoutReplyIn 0.45s ease 1.65s forwards;
-    }
-
-    @keyframes scoutReplyIn {
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    .typing-fade {
-      animation: typingOut 0.3s ease 1.6s forwards;
-    }
-
-    @keyframes typingOut {
-      to {
-        opacity: 0;
-        max-height: 0;
-        margin-bottom: 0;
-        padding-top: 0;
-        padding-bottom: 0;
-        border-width: 0;
-        visibility: hidden;
-      }
-    }
-
-    /* Features */
-    .features {
-      padding: 80px 40px;
-      background: #fff;
-    }
-
-    .section-inner {
-      max-width: 1120px;
-      margin: 0 auto;
-    }
-
-    .eyebrow-green {
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      color: var(--accent);
-      text-transform: uppercase;
-      margin-bottom: 12px;
-    }
-
-    .features h2 {
-      font-size: 52px;
-      line-height: 1.05;
-      color: var(--text);
-      margin-bottom: 48px;
-    }
-
-    .feature-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 24px;
-    }
-
-    .feature-card {
-      background: var(--tint);
-      border: 1px solid transparent;
-      border-radius: 16px;
-      padding: 32px 28px;
-      transition: background 0.2s, transform 0.2s;
-    }
-
-    .feature-card:hover {
-      background: #F8DDD3;
-      transform: translateY(-2px);
-    }
-
-    .feature-card h3 {
-      font-size: 20px;
-      font-weight: 700;
-      color: var(--text);
-      margin-bottom: 12px;
-    }
-
-    .feature-card p {
-      font-size: 14px;
-      color: var(--text);
-      line-height: 1.6;
-    }
-
-    /* How it works */
-    .how {
-      padding: 80px 40px;
-      background: var(--cool-gray);
-    }
-
-    .how h2 {
-      font-size: 52px;
-      line-height: 1.05;
-      color: var(--text);
-      text-align: center;
-      margin-bottom: 56px;
-    }
-
-    .steps {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
-      max-width: 1000px;
-      margin: 0 auto;
-    }
-
-    .step {
-      text-align: center;
-    }
-
-    .step-num {
-      width: 48px;
-      height: 48px;
-      border-radius: 50%;
-      background: var(--accent);
-      color: #fff;
-      font-size: 18px;
-      font-weight: 700;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin: 0 auto 16px;
-    }
-
-    .step p {
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--text);
-      line-height: 1.4;
-    }
-
-    /* Built by */
-    .built {
-      padding: 80px 40px;
-      text-align: center;
-      background: #fff;
-    }
-
-    .built h2 {
-      font-size: 22px;
-      font-weight: 700;
-      color: var(--text);
-      margin-bottom: 12px;
-    }
-
-    .built p {
-      font-size: 15px;
-      color: var(--muted);
-      max-width: 420px;
-      margin: 0 auto 24px;
-      line-height: 1.6;
-    }
-
-    .built a:not(.btn-primary) {
-      color: var(--accent);
-      font-weight: 600;
-      font-size: 14px;
-      border-bottom: 1px solid transparent;
-      transition: border-color 0.2s;
-    }
-
-    .built a:hover {
-      border-bottom-color: var(--accent);
-    }
-
-    /* Footer */
-    .footer {
-      background: var(--dark);
-      padding: 32px 40px 28px;
-    }
-
-    .footer-top {
-      max-width: 1120px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 16px;
-      padding-bottom: 24px;
-      border-bottom: 1px solid rgba(208, 216, 232, 0.25);
-    }
-
-    .footer-top a {
-      color: var(--mid);
-      font-size: 14px;
-      font-weight: 600;
-      transition: color 0.2s;
-    }
-
-    .footer-top a:hover {
-      color: #9ec8f8;
-    }
-
-    .footer-copy {
-      max-width: 1120px;
-      margin: 12px auto 0;
-      font-size: 13px;
-      color: rgba(255, 255, 255, 0.45);
-    }
-
-    @media (max-width: 960px) {
-      .hero {
-        grid-template-columns: 1fr;
-      }
-      .hero-left {
-        max-width: none;
-        padding: 48px 32px 32px;
-      }
-      .hero-right {
-        padding: 24px 32px 56px;
-      }
-      .hero h1 {
-        font-size: clamp(48px, 12vw, 72px);
-      }
-      .feature-grid {
-        grid-template-columns: 1fr;
-      }
-      .steps {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    @media (max-width: 520px) {
-      .nav-inner {
-        padding: 14px 20px;
-      }
-      .nav-links {
-        gap: 14px;
-      }
-      .nav-links a:not(.btn-nav) {
-        display: none;
-      }
-      .hero-left,
-      .features,
-      .how,
-      .built {
-        padding-left: 20px;
-        padding-right: 20px;
-      }
-      .features h2,
-      .how h2 {
-        font-size: 40px;
-      }
-      .steps {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .chat-header {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .ezzy-header-face {
-      flex-shrink: 0;
-      display: inline-flex;
-      align-items: center;
-    }
-    .scout-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 8px;
-    }
-    .ezzy-e-monogram {
-      flex-shrink: 0;
-      margin-top: 2px;
-    }
-    .scout-row .scout-block {
-      flex: 1;
-    }
-
-
-    .msg--cycle{opacity:0;animation:cycleMsgIn 0.4s ease forwards}
-    @keyframes cycleMsgIn{
-      from{opacity:0;transform:translateY(4px)}
-      to{opacity:1;transform:translateY(0)}
-    }
-    .cycle-typing-dots{display:inline-flex;gap:4px;padding:12px 14px;background:#FCEAE6;border-radius:12px}
-    .cycle-typing-dots span{width:6px;height:6px;border-radius:50%;background:#F26B5E;animation:cycleBounce 1.2s ease-in-out infinite}
-    .cycle-typing-dots span:nth-child(2){animation-delay:0.15s}
-    .cycle-typing-dots span:nth-child(3){animation-delay:0.3s}
-    @keyframes cycleBounce{0%,60%,100%{transform:translateY(0);opacity:0.4}30%{transform:translateY(-4px);opacity:1}}
-    /* Conversation cycle */
-    .chat-card.fading .chat-body{opacity:0;transition:opacity 0.4s ease}
-    .chat-body{transition:opacity 0.4s ease}
-.footer-links{color:#F0EDE8;font-size:14px;margin:0;letter-spacing:0.02em;font-weight:500}
-.footer-links a{color:#F0EDE8;text-decoration:underline;text-underline-offset:2px;text-decoration-color:rgba(240,237,232,0.4)}
-.footer-links a:hover{text-decoration-color:#F0EDE8}
-
-/* THE PROBLEM (new section) */
-.problem { padding: 80px 40px; background: var(--tint); }
-.problem h2 { font-size: 52px; line-height: 1.05; color: var(--text); margin-bottom: 16px; text-align: center; }
-.problem .lead { text-align: center; font-size: 16px; color: var(--muted); max-width: 560px; margin: 0 auto 56px; line-height: 1.6; }
-.problem-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 960px; margin: 0 auto; }
-.problem-col { background: #fff; border-radius: 16px; padding: 28px; border: 1px solid var(--border); }
-.problem-col.good { border-color: var(--accent); border-width: 2px; }
-.problem-col h3 { font-size: 18px; font-weight: 700; color: var(--text); margin-bottom: 18px; }
-.problem-col.good h3 { color: var(--accent); }
-.tab-list { list-style: none; padding: 0; margin: 0; }
-.tab-list li { padding: 9px 12px; margin-bottom: 6px; background: #F8F8F8; border-radius: 8px; font-size: 13px; color: var(--text); display: flex; align-items: center; gap: 10px; }
-.tab-list li::before { content: ''; width: 7px; height: 7px; background: var(--muted); border-radius: 50%; flex-shrink: 0; }
-.problem-col.good .tab-list li { background: var(--tint); font-weight: 500; }
-.problem-col.good .tab-list li::before { background: var(--accent); }
-.soon-tag { font-size: 10px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); background: #fff; border: 1px solid var(--accent); border-radius: 5px; padding: 2px 6px; margin-left: auto; }
-.problem-stat { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 12px; color: var(--muted); line-height: 1.5; }
-.problem-stat strong { color: var(--text); font-weight: 700; }
-.problem-col.good .problem-stat strong { color: var(--accent); }
-.problem-takeaway { text-align: center; margin-top: 48px; font-size: 17px; color: var(--text); max-width: 620px; margin-left: auto; margin-right: auto; line-height: 1.55; }
-.problem-takeaway strong { color: var(--accent); font-weight: 700; }
-
-/* WHY I BUILT IT (new section) */
-.why { padding: 96px 40px; background: #fff; border-top: 1px solid var(--border); }
-.why-inner { max-width: 720px; margin: 0 auto; text-align: center; }
-.why .eyebrow-green { text-align: center; margin-bottom: 16px; }
-.why h2 { font-size: 44px; line-height: 1.1; color: var(--text); margin-bottom: 32px; letter-spacing: 0.01em; text-wrap: balance; text-wrap: pretty; }
-.why h2 em { color: var(--accent); font-style: normal; }
-.why p { font-size: 16px; color: var(--text); line-height: 1.7; margin-bottom: 18px; text-align: left; }
-.why-attribution { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border); display: flex; align-items: center; justify-content: center; gap: 14px; }
-.why-avatar { width: 44px; height: 44px; border-radius: 50%; background: var(--tint); color: var(--accent); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; }
-.why-attribution-text { text-align: left; }
-.why-name { font-weight: 700; color: var(--text); font-size: 14px; }
-.why-role { color: var(--muted); font-size: 12px; }
-
-/* MOBILE */
-/* How it works */
-.how { padding: 96px 40px; background: #fff; border-top: 1px solid var(--border); }
-.how h2 { font-size: 52px; line-height: 1.05; color: var(--text); text-align: center; margin-bottom: 48px; }
-.how-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; max-width: 1040px; margin: 0 auto; }
-.how-step { position: relative; background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 28px 26px 26px; }
-.how-num { display: block; font-size: 44px; line-height: 1; color: var(--accent); margin-bottom: 14px; }
-.how-step h3 { font-size: 18px; font-weight: 700; color: var(--text); margin-bottom: 10px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-.how-step h3 .soon-tag { margin-left: 0; }
-.how-step p { font-size: 14.5px; color: var(--muted); line-height: 1.6; margin: 0; }
-.how-note { text-align: center; max-width: 620px; margin: 40px auto 0; font-size: 16px; color: var(--text); line-height: 1.6; }
-/* Plans */
-.plans { padding: 96px 40px; background: var(--tint); }
-.plans h2 { font-size: 52px; line-height: 1.05; color: var(--text); text-align: center; margin-bottom: 48px; }
-.plans-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 900px; margin: 0 auto; align-items: stretch; }
-.plan { background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 28px; display: flex; flex-direction: column; }
-.plan--career { border-color: var(--accent); border-width: 2px; }
-.plan-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
-.plan-head h3 { font-size: 22px; font-weight: 700; color: var(--text); margin: 0; }
-.plan-tag { font-size: 10px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; border-radius: 5px; padding: 3px 7px; white-space: nowrap; }
-.plan-tag.now { color: #1E6B34; background: #E8F4EC; border: 1px solid #1E6B34; }
-.plan-tag.soon { color: var(--accent); background: #fff; border: 1px solid var(--accent); }
-.plan-for { font-size: 14px; color: var(--muted); line-height: 1.55; margin: 0 0 18px; }
-.plan .tab-list { margin-bottom: 22px; }
-.plan .tab-list li { background: #F8F8F8; }
-.plan--career .tab-list li { background: var(--tint); }
-.plan--career .tab-list li::before { background: var(--accent); }
-.plan .btn-primary { margin-top: auto; align-self: flex-start; }
-.plan-foot { margin-top: auto; font-size: 13px; color: var(--muted); }
-.built p { margin-bottom: 20px; }
-@media (max-width: 760px) {
-  .problem-grid, .how-grid, .plans-grid { grid-template-columns: 1fr; }
-  .problem h2, .why h2, .how h2, .plans h2 { font-size: 36px; }
-  .how, .plans { padding: 64px 20px; }
-}
-</style>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="face.css">
 </head>
 <body>
-  <header class="nav">
-    <div class="nav-inner">
-      <a href="#" class="logo" aria-label="Ezzy home">
-        <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="32" height="32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#F26B5E"/><circle cx="11" cy="14" r="1.8" fill="#000"><animate attributeName="opacity" values="1;1;1;0;0;1;1" keyTimes="0;0.7;0.78;0.82;0.86;0.92;1" dur="4s" repeatCount="indefinite"/></circle><path d="M 9.2 14 Q 11 12.5 12.8 14" fill="none" stroke="#000" stroke-width="1.5" stroke-linecap="round" opacity="0"><animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;0.7;0.78;0.82;0.86;0.92;1" dur="4s" repeatCount="indefinite"/></path><circle cx="21" cy="15" r="1.8" fill="#000"><animate attributeName="opacity" values="1;1;1;0;0;1;1" keyTimes="0;0.7;0.78;0.82;0.86;0.92;1" dur="4s" repeatCount="indefinite"/></circle><path d="M 19.2 15 Q 21 13.5 22.8 15" fill="none" stroke="#000" stroke-width="1.5" stroke-linecap="round" opacity="0"><animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;0.7;0.78;0.82;0.86;0.92;1" dur="4s" repeatCount="indefinite"/></path><path d="M 12.5 21 Q 16 23.8 19.5 21" fill="none" stroke="#000" stroke-width="1.8" stroke-linecap="round" opacity="1"><animate attributeName="opacity" values="1;1;1;0.3;0.3;1;1" keyTimes="0;0.7;0.78;0.82;0.86;0.92;1" dur="4s" repeatCount="indefinite"/></path></svg></span>
-        <span class="logo-text">Ezzy.</span>
-      </a>
-      <nav class="nav-links" aria-label="Primary">
-        <!-- <a href="#about">About</a> -->
-        <a class="btn-nav" href="https://app.meetezzy.com" target="_blank" rel="noopener noreferrer">Try Ezzy</a>
-      </nav>
+<header class="wrap">
+  <a class="logo" href="/" aria-label="Ezzy home"><img src="favicon.svg" alt="" width="42" height="42">Ezzy.</a>
+  <nav aria-label="Main"><a href="#features">What Ezzy does</a><a href="#career-brain">Career Brain</a><a href="#plans">Pricing</a><a href="guides/">Guides</a></nav>
+  <a class="button" href="https://app.meetezzy.com">Try Ezzy free <span aria-hidden="true">↗</span></a>
+</header>
+<main>
+  <section class="wrap hero" id="about">
+    <div>
+      <p class="label">Your personal AI career coach</p>
+      <h1>You’re more than your resume.</h1>
+      <p class="intro">Ezzy gets to know your experience, uncovers strengths you may have missed and helps you find and prepare for roles that fit.</p>
+      <div class="actions"><a class="button coral" href="https://app.meetezzy.com">Get started free <span aria-hidden="true">↗</span></a><a href="#how">How it works ↓</a></div>
     </div>
-  </header>
 
-  <main>
-    <section class="hero" id="about">
-      <div class="hero-left">
-        <h1 class="display">Meet Ezzy,<br>your career coach.</h1>
-        <p class="hero-sub">
-          Built by recruiters and hiring managers from top companies, Ezzy learns your career from your resume, shows you the roles you'd actually win, including the ones you'd never think to search for, and gets you ready the way those teams actually screen. Powered by AI that never makes things up: every claim traces back to your resume, your answers, or a real source.
-        </p>
-        <div class="hero-ctas">
-          <a class="btn-primary" href="https://app.meetezzy.com" target="_blank" rel="noopener noreferrer">Try Ezzy →</a>
-          <!-- <a class="btn-outline" href="#features">Learn More →</a> -->
+    <div class="stage" role="group" aria-label="Interactive coaching example">
+      <svg class="friend" data-face="default" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#F26B5E"/></svg>
+      <div class="demo">
+        <div class="bar"><b>Ezzy.</b> Coaching example</div>
+        <div aria-live="polite" aria-atomic="true">
+          <article>
+            <h3>Finding a strength</h3>
+            <p>You trained six new hires. Who put the training together?</p>
+            <p class="reply">I did. I built the whole onboarding program from scratch.</p>
+            <p>That’s program design experience. Let’s put it on your resume.</p>
+          </article>
+          <article hidden>
+            <h3>Resume review</h3>
+            <small>Original</small><p>Helped with onboarding.</p>
+            <small>Suggested rewrite</small><p class="highlight">Designed the onboarding program and trained six new hires.</p>
+            <p>Now a hiring manager can see what you owned and who you trained.</p>
+          </article>
+          <article hidden>
+            <h3>Job fit · Training specialist</h3>
+            <small>Role requirement</small><p>Design and deliver employee training.</p>
+            <p class="highlight">✓ Your onboarding program shows both skills.</p>
+            <p>The role also asks for experience measuring results. How did you know the training worked?</p>
+          </article>
+          <article hidden>
+            <h3>Mock interview</h3>
+            <p>How did you know the training worked?</p>
+            <p class="reply">All six hires handled their first customer calls independently by week two.</p>
+            <p>Keep that detail. It gives the interviewer a clear picture of what changed.</p>
+          </article>
+        </div>
+        <div class="controls" hidden>
+          <button type="button" aria-label="Previous example step">←</button>
+          <span>1 of 4</span>
+          <button type="button">See resume edit →</button>
         </div>
       </div>
-      <div class="hero-right">
-        
-        <div class="chat-float">
-          <div class="chat-card">
-            <div class="chat-header"><span class="ezzy-header-face" aria-hidden="true"><svg viewBox="0 0 32 32" width="22" height="22" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="14" fill="#F26B5E"/><circle cx="11" cy="14" r="1.6" fill="#000"><animate attributeName="opacity" values="1;1;1;0;0;1;1" keyTimes="0;0.7;0.78;0.82;0.86;0.92;1" dur="4s" repeatCount="indefinite"/></circle><path d="M 9.4 14 Q 11 12.7 12.6 14" fill="none" stroke="#000" stroke-width="1.4" stroke-linecap="round" opacity="0"><animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;0.7;0.78;0.82;0.86;0.92;1" dur="4s" repeatCount="indefinite"/></path><circle cx="21" cy="15" r="1.6" fill="#000"><animate attributeName="opacity" values="1;1;1;0;0;1;1" keyTimes="0;0.7;0.78;0.82;0.86;0.92;1" dur="4s" repeatCount="indefinite"/></circle><path d="M 19.4 15 Q 21 13.7 22.6 15" fill="none" stroke="#000" stroke-width="1.4" stroke-linecap="round" opacity="0"><animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;0.7;0.78;0.82;0.86;0.92;1" dur="4s" repeatCount="indefinite"/></path><path d="M 12.5 21 Q 16 23.5 19.5 21" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round" opacity="1"><animate attributeName="opacity" values="1;1;1;0.3;0.3;1;1" keyTimes="0;0.7;0.78;0.82;0.86;0.92;1" dur="4s" repeatCount="indefinite"/></path></svg></span><span style="font-weight:600;font-size:15px">Ezzy.</span><span style="color:#666;margin:0 4px">·</span><span id="preview-mode-label" style="color:#666;font-size:13px">My Career</span></div>
-            <div class="chat-body" id="chat-body"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="problem">
-      <p class="eyebrow-green" style="text-align: center;">THE PROBLEM</p>
-      <h2 class="display">You search by title.<br>The right roles don't.</h2>
-      <p class="lead">Most people job-hunt by typing the title they already have. The roles they'd win under a different name never show up. And nothing they use remembers them from one week to the next.</p>
-
-      <div class="problem-grid">
-        <div class="problem-col">
-          <h3>Without Ezzy</h3>
-          <ul class="tab-list">
-            <li>Job boards that only match your current title</li>
-            <li>ChatGPT that forgets you between sessions</li>
-            <li>AI that invents metrics to make your resume sound better</li>
-            <li>Glassdoor for what to expect</li>
-            <li>Google Docs for answer drafts</li>
-            <li>YouTube for STAR method tutorials</li>
-            <li>A resume builder for tailoring</li>
-            <li>A spreadsheet to track it all</li>
-          </ul>
-          <p class="problem-stat"><strong>8+ tools.</strong> None of them know you. Nothing remembers what you did yesterday.</p>
-        </div>
-
-        <div class="problem-col good">
-          <h3>With Ezzy</h3>
-          <ul class="tab-list">
-            <li>Tell Ezzy about your career once</li>
-            <li>See open roles that fit, with the reason why, and check your fit against the full posting</li>
-            <li>Not sure a role is for you? Talk it through and leave with a stance</li>
-            <li>Find roles you'd never have searched for <span class="soon-tag">Coming soon</span></li>
-            <li>Sharpen your resume against the posting</li>
-            <li>Practice, then run a full mock interview</li>
-            <li>Get a readiness score computed from your own answers</li>
-            <li>Research the company before you walk in, with real sources</li>
-            <li>Pick up where you left off, every time</li>
-          </ul>
-          <p class="problem-stat"><strong>One coach.</strong> Knows your resume, your target, and your last session. Never makes anything up.</p>
-        </div>
-      </div>
-
-      <p class="problem-takeaway">You could piece it all together yourself. <strong>Or you could open Ezzy and let it get to know you.</strong></p>
-    </section>
-
-    <section class="how" id="how">
-      <p class="eyebrow-green" style="text-align:center;">HOW IT WORKS</p>
-      <h2 class="display">Three steps. One coach.</h2>
-      <div class="how-grid">
-        <div class="how-step">
-          <span class="how-num display">1</span>
-          <h3>Tell Ezzy about your career</h3>
-          <p>Drop your resume. Ezzy builds a profile of what you've actually done, with the line each item came from, and where you want to go next. It all lives on My Career, and every line is yours to edit or remove.</p>
-        </div>
-        <div class="how-step">
-          <span class="how-num display">2</span>
-          <h3>See where you fit</h3>
-          <p>Open roles from the companies' own job boards, matched to your target. Check my fit reads the full posting and gives a verdict with the reasons and what would improve your odds. Not sure you even want it? Ezzy reads it against what you said you want, and talks it through with you.</p>
-        </div>
-        <div class="how-step">
-          <span class="how-num display">3</span>
-          <h3>Get ready for those interviews</h3>
-          <p>Resume review against the posting. Practice questions, STAR coaching, a full mock interview, and company research, all with your profile and target already in the room. After five answers you get a scorecard, every mark tied to something you said.</p>
-        </div>
-      </div>
-      <p class="how-note">Know exactly what you want? Type it and skip to step two. No idea what's next? Ezzy talks it through with you until there's a target worth chasing.</p>
-    </section>
-
-    <section class="plans" id="plans">
-      <p class="eyebrow-green" style="text-align:center;">TWO WAYS IN</p>
-      <h2 class="display">Start with what you need today.</h2>
-      <div class="plans-grid">
-        <div class="plan">
-          <div class="plan-head"><h3>Resume Review</h3><span class="plan-tag now">$9.99, one time</span></div>
-          <p class="plan-for">For one resume, done right. No subscription.</p>
-          <ul class="tab-list">
-            <li>A full recruiter-style review with a scorecard</li>
-            <li>Rewrites grounded in what your resume already says</li>
-            <li>A gap analysis against a posting you have in hand</li>
-            <li>Ezzy learns your skills and experience from it, with the line each came from</li>
-          </ul>
-        </div>
-        <div class="plan plan--career">
-          <div class="plan-head"><h3>Career</h3><span class="plan-tag now">$19.99 a month</span></div>
-          <p class="plan-for">For the whole search. Cancel when you're hired.</p>
-          <ul class="tab-list">
-            <li>Unlimited practice, STAR coaching and mock interviews, each with a scorecard</li>
-            <li>Full resume reviews against the jobs you want</li>
-            <li>Company research with real, linked sources and employer ratings</li>
-            <li>Open roles that fit, with Check my fit on any of them</li>
-            <li>Talk any opportunity through and leave with a stance</li>
-            <li>My Career: your target, what Ezzy knows, your scores, sessions and opportunities on one page</li>
-          </ul>
-          <p class="plan-foot">Start free today. Your profile carries over.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="why">
-      <div class="why-inner">
-        <p class="eyebrow-green">WHY EZZY EXISTS</p>
-        <h2 class="display">Qualified people miss the right roles.<br><em>Then fail the interviews they get.</em></h2>
-        <p>Ezzy's founder has watched thousands of interviews go sideways. Brilliant candidates underperforming in conversations they were absolutely qualified to win. Not because they couldn't do the job, but because they ran out of time to prep, drowned in tabs, or never got real feedback on their answers.</p>
-        <p>The other half of the problem is the part candidates never see: the roles they'd have won under a different title. Hiring teams read a resume for what someone can do, not what their last title said. Almost nobody does that for the candidate.</p>
-        <p>Generic AI tools won't fix either problem. Static review sites won't. Ezzy is what every candidate should have: one coach that knows your career, your target, and your last session, and works both sides of the search for you.</p>
-        <p>And it doesn't make things up. Every quote in a resume review is checked against your resume before you see it. Every score is computed from your own answers, dimension by dimension. Company research links to the sources it used, or tells you it couldn't verify something. When Ezzy can't back a claim, it says so instead of guessing.</p>
-      </div>
-    </section>
-
-    
-    <section class="built">
-      <h2>Show up your best, every time.</h2>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="footer-top">
-      <a href="#" class="logo logo--footer" aria-label="Ezzy home">
-        <span class="logo-mark" aria-hidden="true">
-          <svg viewBox="0 0 32 32" width="40" height="40" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="14" fill="#F26B5E"/><circle cx="11" cy="14" r="1.8" fill="#000"/><circle cx="21" cy="15" r="1.8" fill="#000"/><path d="M 12.5 21 Q 16 23.8 19.5 21" fill="none" stroke="#000" stroke-width="1.8" stroke-linecap="round"/></svg>
-        </span>
-        <span class="logo-text">Ezzy.</span>
-      </a>
-      <p class="footer-links"><a href="guides/">Guides</a> · <a href="privacy.html">Privacy</a> · <a href="privacy.html#employers">For employers</a> · <a href="mailto:hello@meetezzy.com">Feedback</a></p>
     </div>
-    <p class="footer-copy">© <span id="y"></span> Ezzy. All rights reserved.</p>
-  </footer>
-  <script>
-    document.getElementById('y').textContent = new Date().getFullYear();
-  </script>
+  </section>
+  <section class="wrap product-story" id="features">
+    <div class="product-heading"><div><p class="label">Your next move, in view</p><h2>See what you can do with Ezzy.</h2></div><p>Find your fit, tell your story and prepare for the conversation.</p></div>
+    <div class="product-tabs" role="tablist" aria-label="Explore Ezzy">
+      <button role="tab" id="tab-jobs" aria-controls="panel-jobs" aria-selected="true">Find your fit</button>
+      <button role="tab" id="tab-resume" aria-controls="panel-resume" aria-selected="false" tabindex="-1">Sharpen your resume</button>
+      <button role="tab" id="tab-interview" aria-controls="panel-interview" aria-selected="false" tabindex="-1">Practice your answers</button>
+    </div>
+    <div class="product-panel" role="tabpanel" id="panel-jobs" aria-labelledby="tab-jobs">
+      <div><svg data-face="curious" viewBox="0 0 32 32" aria-hidden="true"></svg><h3>Look beyond the job title.</h3><p>Check a posting against your experience, including transferable skills. See the evidence behind each match and where you need a stronger example.</p><p class="supporting">Talk through the tradeoffs, then save the opportunity and track each application and interview round in My Career.</p></div>
+      <div class="product-example"><div class="example-bar">Check my fit <span>Illustrative example</span></div><h4>Training specialist</h4><dl><dt>Design and deliver employee training</dt><dd class="supported">Supported by your experience</dd><dd>Designed an onboarding program and trained six new hires.</dd><dt>Measure training effectiveness</dt><dd>Needs a stronger example</dd><dd>What changed for the team after the training?</dd></dl></div>
+    </div>
+    <div class="product-panel" role="tabpanel" id="panel-resume" aria-labelledby="tab-resume" hidden>
+      <div><svg data-face="thinking" viewBox="0 0 32 32" aria-hidden="true"></svg><h3>Give your experience its due.</h3><p>Get a full scorecard, prioritized edits and rewrites grounded in your work. Include a posting to check the requirements, or explore an accomplishment you left out.</p><p class="supporting">Review every suggested change. You choose which new accomplishments to save.</p></div>
+      <div class="product-example"><div class="example-bar">Resume review <span>Illustrative example</span></div><h4>Make ownership clear</h4><small>Your original bullet</small><p class="original-bullet">Helped with onboarding.</p><small>After confirming your role</small><p class="edited-bullet">Designed the onboarding program and trained six new hires.</p><p>The new version shows what you built and who you trained.</p></div>
+    </div>
+    <div class="product-panel" role="tabpanel" id="panel-interview" aria-labelledby="tab-interview" hidden>
+      <div><svg data-face="listening" viewBox="0 0 32 32" aria-hidden="true"></svg><h3>Find your words before it counts.</h3><p>Speak or type your answers in practice, STAR coaching and mock interviews. Get feedback tied to your own words, then return to your scorecards and past sessions.</p><p class="supporting">Prepare with company research and linked sources before you walk into the interview.</p></div>
+      <div class="product-example"><div class="example-bar">Interview coaching <span>Illustrative example</span></div><h4>Tell me about a process you improved.</h4><p class="answer-example">“I redesigned onboarding. All six hires handled customer calls independently by week two.”</p><small>Coaching feedback</small><p>You’ve explained what changed. Add the problem you noticed first, then walk through the decisions you made.</p></div>
+    </div>
+    <div class="start-strip" id="how"><span>Start with your resume</span><span>Choose a target role</span><span>Build on every session</span></div>
+  </section>
+  <section class="brain-section" id="career-brain">
+    <div class="wrap brain-grid">
+      <div><p class="label">Introducing Career Brain</p><h2>A little smarter every time you talk.</h2><p>Every accomplishment you confirm, interview you practice and preference you save helps Ezzy understand your experience and what you want next.</p><p class="supporting">A confirmed accomplishment can strengthen future coaching and change the assessment of a saved role. Review and correct what’s saved in My Career.</p></div>
+      <div class="brain-visual">
+        <svg class="connections" viewBox="0 0 480 340" preserveAspectRatio="none" aria-hidden="true"><g><path pathLength="100"/><path pathLength="100"/><path pathLength="100"/><path pathLength="100"/><path pathLength="100"/></g></svg>
+        <svg class="brain-face" data-face="delighted" viewBox="0 0 32 32" aria-hidden="true"></svg>
+        <div class="brain-options" role="group" aria-label="Explore Career Brain">
+          <button aria-pressed="true" data-detail="The roles, responsibilities and skills you bring, with supporting evidence.">Your experience</button>
+          <button aria-pressed="false" data-detail="Accomplishments you confirm, ready to inform coaching and job fit.">Your accomplishments</button>
+          <button aria-pressed="false" data-detail="The priorities and tradeoffs you choose to save for future recommendations.">Your preferences</button>
+          <button aria-pressed="false" data-detail="Past sessions and scorecards you can return to as you prepare.">Your interview history</button>
+          <button aria-pressed="false" data-detail="Your target role and career direction, which you can update as plans change.">Your career goals</button>
+        </div>
+      </div>
+      <p class="brain-caption" aria-live="polite">The roles, responsibilities and skills you bring, with supporting evidence.</p>
+    </div>
+  </section>
+  <section class="wrap" id="plans">
+    <p class="label">Pricing</p><h2>Start where you are.</h2>
+    <div class="plans">
+      <div><h3>Free</h3><strong>$0</strong><p>Get to know Ezzy.</p><ul><li>One basic resume review with general feedback</li><li>Up to eight practice replies from Ezzy, including the opening question</li></ul><p class="plan-detail">Free limits don’t reset.</p><a class="button" href="https://app.meetezzy.com/">Get started free <span aria-hidden="true">↗</span></a></div>
+      <div><h3>Resume Review</h3><strong>$9.99 <span>one time</span></strong><p>One resume, reviewed in depth.</p><ul><li>Full recruiter-style review and scorecard</li><li>Prioritized edits and suggested rewrites grounded in your experience</li><li>Requirement-by-requirement analysis when you include a job posting</li><li>Skills and experience saved with supporting evidence</li></ul><a class="button" href="https://app.meetezzy.com/?choose=resume_review">Get a resume review <span aria-hidden="true">↗</span></a></div>
+      <div><h3>Career</h3><strong>$19.99 <span>a month</span></strong><p>Ongoing support for your search.</p><ul><li>Unlimited practice, STAR coaching and mock interviews with scorecards</li><li>Full resume reviews against your target roles</li><li>Company research with linked sources</li><li>Job matches and Check my fit</li><li>Conversations about career opportunities and tradeoffs</li><li>My Career, session history and application tracking</li></ul><p class="plan-detail">Start free. Your profile carries over.</p><a class="button" href="https://app.meetezzy.com/?choose=career">Choose Career <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </section>
+  <section class="why-story" id="founder">
+    <div class="wrap split">
+      <div><p class="label">Why Ezzy exists</p><h2>Good experience deserves to be understood.</h2></div>
+      <div><p>I built Ezzy after a decade in recruiting at Spotify, Zocdoc and Warner Music Group. I saw capable people struggle to explain the work they’d done, especially when it mattered most.</p><p>A resume rarely tells the whole story. Sometimes the strongest example comes out in a follow-up question. I wanted more people to have someone who asks that question, remembers the answer and helps them see where it could take them.</p><p class="founder-signature"><span class="founder-portrait"><img src="ari.jpg?v=2" alt="" width="72" height="72" loading="lazy"></span>Ari B. - Founder, Meet Ezzy</p>
+      <h3>Advice you can check</h3><p>Resume quotes are checked against your document. Interview scores are computed from evidence in your answers. Company research includes sources so you can read further. Ezzy can still make mistakes, and you can review and correct the information it uses.</p></div>
+    </div>
+  </section>
+  <section class="close">
+    <div class="wrap">
+      <svg class="closing-face" data-face="encouraging" viewBox="0 0 32 32" aria-hidden="true"></svg>
+      <h2>Let’s discover what you’re capable of.</h2>
+      <p>Get to know Ezzy. Let her get to know you.</p>
+      <a class="button" href="https://app.meetezzy.com">Get started free <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="logo" href="/">Ezzy.</a>
+  <a href="guides/">Guides</a><a href="privacy.html">Privacy</a><a href="privacy.html#employers">For employers</a><a href="mailto:hello@meetezzy.com">Feedback</a>
+</footer>
+<script src="face.js"></script>
 <script>
-(function(){
-  var modeLabels = ['My Career', 'Practice Q&A', 'Scorecard', 'Mock Interview', 'Resume Review'];
-  var modeLabelEl = document.getElementById('preview-mode-label');
-  var conversations = [
-    [
-      {role:'user', text:'What roles am I actually a fit for?'},
-      {role:'bot',  text:"Three strong fits from your profile. One you probably haven't searched: Product Marketing Manager. Your launch and positioning work is exactly what those postings ask for, under a different title."},
-      {role:'user', text:"I never would have looked at that."}
-    ],
-    [
-      {role:'user', text:'Can you ask me a behavioral question?'},
-      {role:'bot',  text:'Tell me about a time you had to influence someone without authority.'},
-      {role:'user', text:'I led a cross-team initiative at my last company...'}
-    ],
-    [
-      {role:'user', text:'How did that set go?'},
-      {role:'bot',  text:'7.2 out of 10, computed from your five answers. Results was your low mark: two answers had an outcome but no number. Every score is tied to a quote from what you said.'},
-      {role:'user', text:'So I need to say the number next time.'}
-    ],
-    [
-      {role:'user', text:'Run a mock interview for a Product Manager role.'},
-      {role:'bot',  text:"Absolutely. I'll play the hiring manager. Let's start with introductions, then move into product sense and behavioral questions. Ready?"},
-      {role:'user', text:"Yes, let's go."}
-    ],
-    [
-      {role:'user', text:'Can you review my resume against this PM job description?'},
-      {role:'bot',  text:'Got it. Top change: your first bullet says "Owned activation for the core product." Two lines down you mention the 23% lift. Lead with that number. I only use figures that are already in your resume.'},
-      {role:'user', text:"That's a great catch."}
-    ]
-  ];
+  document.querySelectorAll("[data-face]").forEach(face=>EzzyArt.paint(face,face.dataset.face));
+  const stage = document.querySelector('.stage');
+  const slides = stage.querySelectorAll('article');
+  const controls = stage.querySelector('.controls');
+  const [back, next] = controls.querySelectorAll('button');
+  const labels = ['See resume edit', 'Check job fit', 'Practice interview', 'Start again'];
+  let step = 0;
+  function showStep(index) {
+    step = (index + slides.length) % slides.length;
+    slides.forEach((slide, i) => slide.hidden = i !== step);
+    stage.dataset.step = step;
+    EzzyArt.paint(stage.querySelector(".friend"),["default","thinking","curious","listening"][step]);
+    controls.querySelector('span').textContent = (step + 1) + ' of ' + slides.length;
+    next.textContent = labels[step] + ' →';
+  }
+  back.onclick = () => showStep(step - 1);
+  next.onclick = () => showStep(step + 1);
+  showStep(0);
+  controls.hidden = false;
 
-  var EZZY_E = '<span class="ezzy-e-monogram" aria-hidden="true"><svg viewBox="0 0 32 32" width="22" height="22" xmlns="http:/ww.w3.org/2000/svg"><circle cx="16" cy="16" r="14" fill="#FCEAE6"/><text x="16" y="22" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="700" fill="#000">E</text></svg></span>';
-
-  var body = document.getElementById('chat-body');
-  if(!body) return;
-  var card = body.closest('.chat-card');
-  var idx = 0;
-
-  function render(convo){
-    body.innerHTML = '';
-    if(modeLabelEl && modeLabels[idx]) modeLabelEl.textContent = modeLabels[idx];
-    var timeline = [];
-    var t = 0;
-    convo.forEach(function(m){
-      if(m.role === 'user'){
-        timeline.push({type:'user', text:m.text, at:t});
-        t += 1400;
-      } else {
-        timeline.push({type:'typing', at:t});
-        t += 1200;
-        timeline.push({type:'bot', text:m.text, at:t});
-        t += 3500;
-      }
-    });
-    timeline.forEach(function(step){
-      setTimeout(function(){
-        if(step.type === 'user'){
-          var el = document.createElement('div');
-          el.className = 'msg msg--user msg--cycle';
-          el.textContent = step.text;
-          body.appendChild(el);
-        } else if(step.type === 'typing'){
-          var typingEl = document.createElement('div');
-          typingEl.className = 'scout-row msg--cycle';
-          typingEl.id = 'cycle-typing';
-          typingEl.innerHTML = EZZY_E + '<div class="scout-block"><div class="cycle-typing-dots"><span></span><span></span><span></span></div></div>';
-          body.appendChild(typingEl);
-        } else if(step.type === 'bot'){
-          var existing = document.getElementById('cycle-typing');
-          if(existing) existing.remove();
-          var botEl = document.createElement('div');
-          botEl.className = 'scout-row msg--cycle';
-          botEl.innerHTML = EZZY_E + '<div class="scout-block"><div class="scout-reply">' + escapeHtml(step.text) + '</div></div>';
-          body.appendChild(botEl);
-        }
-      }, step.at);
+  const tabs=[...document.querySelectorAll('[role="tab"]')];
+  function selectTab(tab){
+    tabs.forEach(t=>{
+      const selected=t===tab;
+      t.setAttribute('aria-selected',selected);
+      t.tabIndex=selected ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden=!selected;
     });
   }
-
-  function escapeHtml(s){
-    return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  tabs.forEach((tab,i)=>{
+    tab.onclick=()=>selectTab(tab);
+    tab.onkeydown=e=>{
+      let next;
+      if(e.key==='ArrowRight')next=(i+1)%tabs.length;
+      if(e.key==='ArrowLeft')next=(i+tabs.length-1)%tabs.length;
+      if(e.key==='Home')next=0;
+      if(e.key==='End')next=tabs.length-1;
+      if(next===undefined)return;
+      e.preventDefault();selectTab(tabs[next]);tabs[next].focus();
+    };
+  });
+  const diagram = document.querySelector('.brain-visual');
+  const options = [...diagram.querySelectorAll('button')];
+  const lines = [...diagram.querySelectorAll('.connections path')];
+  function connectBrain(){
+    const box = diagram.getBoundingClientRect();
+    const center = element=>{
+      const r = element.getBoundingClientRect();
+      return [(r.left+r.width/2-box.left)*480/box.width, (r.top+r.height/2-box.top)*340/box.height];
+    };
+    const origin = center(diagram.querySelector('.brain-face'));
+    options.forEach((button,i)=>lines[i].setAttribute('d','M'+origin+' L'+center(button)));
   }
-
-  function tick(){
-    if(card) card.classList.add('fading');
-    setTimeout(function(){
-      idx = (idx + 1) % conversations.length;
-      render(conversations[idx]);
-      if(card) card.classList.remove('fading');
-    }, 400);
+  function emphasize(index){
+    lines.forEach((line,i)=>line.classList.toggle('active',i===index));
   }
-
-  render(conversations[0]);
-  setInterval(tick, 11000);
-})();
+  function restoreSelection(){
+    emphasize(options.findIndex(button=>button.getAttribute('aria-pressed')==='true'));
+  }
+  options.forEach((button,i)=>{
+    button.onpointerenter=button.onfocus=()=>emphasize(i);
+    button.onpointerleave=button.onblur=restoreSelection;
+    button.onclick=()=>{
+      options.forEach(b=>b.setAttribute('aria-pressed',b===button));
+      document.querySelector('.brain-caption').textContent=button.dataset.detail;
+      emphasize(i);
+    };
+  });
+  connectBrain();
+  restoreSelection();
+  const resizeBrain = new ResizeObserver(connectBrain);
+  [diagram,...options].forEach(el=>resizeBrain.observe(el));
 </script>
 </body>
 </html>
