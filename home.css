@@ -21,7 +21,8 @@ header,footer {justify-content:space-between;padding:23px 0}
 nav,footer,.actions {gap:26px;font-size:14px;font-weight:500}
 .logo {font-weight:600;font-size:25px;letter-spacing:-.04em;gap:5px}
 .button,button {border:0;border-radius:7px;background:var(--ink);color:white;cursor:pointer;font:inherit;font-size:14px;font-weight:500;padding:11px 17px;gap:10px;justify-content:center}
-.button span {font:22px/1 Arial}
+.cta-arrow {width:20px;height:20px;flex:none;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.text-cta,.controls button {display:inline-flex;align-items:center;gap:8px}
 .button:hover,button:hover {background:#46433e;text-decoration:none}
 .button.coral {background:var(--ink);color:white;font-size:14px;padding:12px 19px}
 .button.coral:hover {background:#46433e}
