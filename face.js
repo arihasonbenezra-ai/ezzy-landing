@@ -46,7 +46,7 @@
       const top = mid+curve*4/3, bottom = mid+(curve+open)*4/3;
       mouth.setAttribute('d',`M${a} ${y} C${a+inset} ${top} ${b-inset} ${top} ${b} ${y-lift} C${b-inset} ${bottom} ${a+inset} ${bottom} ${a} ${y}Z`);
     }
-    return name=>{
+    return (name,duration)=>{
       if(svg.dataset.expression===name) return;
       svg.dataset.expression = name;
       svg.classList.toggle('can-blink',shapes[name][0][3]>0);
@@ -55,7 +55,7 @@
       if(!from || reduced.matches){ draw(target); return; }
       const start = performance.now();
       function tick(now){
-        const t = Math.max(0, Math.min(1,(now-start)/230));
+        const t = Math.max(0, Math.min(1,(now-start)/duration));
         const ease = t*t*(3-2*t);
         draw(target.map((n,i)=>from[i]+(n-from[i])*ease));
         if(t<1) frame=requestAnimationFrame(tick);
@@ -64,9 +64,9 @@
     };
   }
 
-  function paint(svg,name){
+  function paint(svg,name,duration=230){
     if(!instances.has(svg)) instances.set(svg,mount(svg));
-    instances.get(svg)(name);
+    instances.get(svg)(name,duration);
   }
   window.EzzyArt = {paint, names:Object.keys(shapes)};
   const header = document.getElementById('ezzy-header');

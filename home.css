@@ -179,17 +179,23 @@ footer.wrap{border-top:1px solid var(--line)}
 .brain-options button:hover{background:white}
 .brain-options button:nth-child(1){left:0;top:30px}
 .brain-options button:nth-child(2){right:0;top:30px}
-.brain-options button:nth-child(3){left:0;top:215px}
-.brain-options button:nth-child(4){right:0;top:215px}
-.brain-options button:nth-child(5){left:50%;bottom:0;transform:translateX(-50%);white-space:nowrap}
-.brain-caption{grid-column:2;text-align:center;font-size:13px;min-height:3.3em;margin-top:22px;max-width:48ch;justify-self:center}
+.brain-options button:nth-child(3){right:0;top:215px}
+.brain-options button:nth-child(4){left:50%;bottom:0;transform:translateX(-50%);white-space:nowrap}
+.brain-options button:nth-child(5){left:0;top:215px}
+.brain-caption span{grid-area:1/1}
+.brain-caption span[aria-hidden=true]{visibility:hidden;opacity:0}
+.brain-caption{display:grid;grid-column:2;text-align:center;font-size:13px;min-height:3.3em;margin-top:22px;max-width:48ch;justify-self:center}
 .founder-signature{font-size:14px;font-weight:500;color:var(--ink)}
 .closing-face{width:64px;height:64px}
 .friend .eyes path{fill:#000;stroke:#000}
 .friend .mouth{fill:#000}
 .friend .confetti path{fill:none}
 @media(prefers-reduced-motion:no-preference){
- .connections path{transition:stroke .2s,stroke-width .2s}
+ .brain-caption span{transition:opacity .3s ease,visibility .3s}
+ .brain-options button{transition:color .3s,border-color .3s,background .3s}
+ .brain-visual .brain-face .features,.brain-visual .brain-face .mouth{transition-duration:.3s}
+ .brain-visual[data-offscreen] .connections path.active,.brain-visual[data-offscreen] .brain-face.ezzy-face *{animation-play-state:paused}
+ .connections path{transition:stroke .3s,stroke-width .3s}
  .connections path.active{stroke-dasharray:3 4;animation:connect 2.4s linear infinite}
  @keyframes connect{to{stroke-dashoffset:21}}
 }

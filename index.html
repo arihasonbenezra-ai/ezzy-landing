@@ -121,16 +121,22 @@
       <div><p class="label">Introducing Career Brain</p><h2>A little smarter every time you talk.</h2><p>Every accomplishment you confirm, interview you practice and preference you save helps Ezzy understand your experience and what you want next.</p><p class="supporting">A confirmed accomplishment can strengthen future coaching and change the assessment of a saved role. Review and correct what’s saved in My Career.</p></div>
       <div class="brain-visual">
         <svg class="connections" viewBox="0 0 480 340" preserveAspectRatio="none" aria-hidden="true"><g><path pathLength="100"/><path pathLength="100"/><path pathLength="100"/><path pathLength="100"/><path pathLength="100"/></g></svg>
-        <svg class="brain-face" data-face="delighted" viewBox="0 0 32 32" aria-hidden="true"></svg>
+        <svg class="brain-face" viewBox="0 0 32 32" aria-hidden="true"></svg>
         <div class="brain-options" role="group" aria-label="Explore Career Brain">
-          <button aria-pressed="true" data-detail="The roles, responsibilities and skills you bring, with supporting evidence.">Your experience</button>
-          <button aria-pressed="false" data-detail="Accomplishments you confirm, ready to inform coaching and job fit.">Your accomplishments</button>
-          <button aria-pressed="false" data-detail="The priorities and tradeoffs you choose to save for future recommendations.">Your preferences</button>
-          <button aria-pressed="false" data-detail="Past sessions and scorecards you can return to as you prepare.">Your interview history</button>
-          <button aria-pressed="false" data-detail="Your target role and career direction, which you can update as plans change.">Your career goals</button>
+          <button aria-pressed="true" aria-describedby="brain-experience" data-pose="thinking">Your experience</button>
+          <button aria-pressed="false" aria-describedby="brain-accomplishments" data-pose="delighted">Your accomplishments</button>
+          <button aria-pressed="false" aria-describedby="brain-interview" data-pose="listening">Your interview history</button>
+          <button aria-pressed="false" aria-describedby="brain-career" data-pose="encouraging">Your career goals</button>
+          <button aria-pressed="false" aria-describedby="brain-preferences" data-pose="curious">Your preferences</button>
         </div>
       </div>
-      <p class="brain-caption" aria-live="polite">The roles, responsibilities and skills you bring, with supporting evidence.</p>
+      <p class="brain-caption">
+        <span id="brain-experience" aria-hidden="false">The roles, responsibilities and skills you bring, with supporting evidence.</span>
+        <span id="brain-accomplishments" aria-hidden="true">Accomplishments you confirm, ready to inform coaching and job fit.</span>
+        <span id="brain-interview" aria-hidden="true">Past sessions and scorecards you can return to as you prepare.</span>
+        <span id="brain-career" aria-hidden="true">Your target role and career direction, which you can update as plans change.</span>
+        <span id="brain-preferences" aria-hidden="true">The priorities and tradeoffs you choose to save for future recommendations.</span>
+      </p>
     </div>
   </section>
   <section class="wrap" id="plans">
@@ -205,36 +211,96 @@
     };
   });
   const diagram = document.querySelector('.brain-visual');
+  const brainFace = diagram.querySelector('.brain-face');
   const options = [...diagram.querySelectorAll('button')];
   const lines = [...diagram.querySelectorAll('.connections path')];
+  const captions = options.map(button=>document.getElementById(button.getAttribute('aria-describedby')));
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const dwell = 4000;
+  let active = 0, hovering = false, keyboardFocus = false, visible = false;
+  let timer, deadline, remaining = dwell;
+
   function connectBrain(){
     const box = diagram.getBoundingClientRect();
     const center = element=>{
       const r = element.getBoundingClientRect();
       return [(r.left+r.width/2-box.left)*480/box.width, (r.top+r.height/2-box.top)*340/box.height];
     };
-    const origin = center(diagram.querySelector('.brain-face'));
+    // The positive dash offset travels toward the start of each path at Ezzy.
+    const origin = center(brainFace);
     options.forEach((button,i)=>lines[i].setAttribute('d','M'+origin+' L'+center(button)));
   }
-  function emphasize(index){
-    lines.forEach((line,i)=>line.classList.toggle('active',i===index));
+
+  function syncCycle(){
+    const onScreen = visible && !document.hidden;
+    diagram.toggleAttribute('data-offscreen',!onScreen);
+    if(!onScreen || reducedMotion.matches || hovering || keyboardFocus){
+      if(timer !== undefined){
+        remaining = Math.max(0,deadline-performance.now());
+        clearTimeout(timer);
+        timer = undefined;
+      }
+    } else if(timer === undefined){
+      deadline = performance.now()+remaining;
+      timer = setTimeout(()=>activate((active+1)%options.length),remaining);
+    }
   }
-  function restoreSelection(){
-    emphasize(options.findIndex(button=>button.getAttribute('aria-pressed')==='true'));
+
+  function activate(index){
+    clearTimeout(timer);
+    timer = undefined;
+    remaining = dwell;
+    active = index;
+    options.forEach((button,i)=>{
+      const selected = i===index;
+      button.setAttribute('aria-pressed',selected);
+      lines[i].classList.toggle('active',selected);
+      captions[i].setAttribute('aria-hidden',!selected);
+    });
+    EzzyArt.paint(brainFace,options[index].dataset.pose,300);
+    syncCycle();
   }
+
   options.forEach((button,i)=>{
-    button.onpointerenter=button.onfocus=()=>emphasize(i);
-    button.onpointerleave=button.onblur=restoreSelection;
-    button.onclick=()=>{
-      options.forEach(b=>b.setAttribute('aria-pressed',b===button));
-      document.querySelector('.brain-caption').textContent=button.dataset.detail;
-      emphasize(i);
+    button.onpointerenter = event=>{
+      if(event.pointerType==='touch') return;
+      hovering = true;
+      activate(i);
+    };
+    button.onfocus = ()=>{
+      keyboardFocus = button.matches(':focus-visible');
+      if(keyboardFocus) activate(i);
+    };
+    button.onclick = ()=>activate(i);
+    button.onkeydown = event=>{
+      const count = options.length;
+      const next = {ArrowRight:(i+1)%count, ArrowDown:(i+1)%count,
+        ArrowLeft:(i+count-1)%count, ArrowUp:(i+count-1)%count, Home:0, End:count-1}[event.key];
+      if(next===undefined) return;
+      event.preventDefault();
+      options[next].focus();
     };
   });
+  diagram.onpointerleave = event=>{
+    if(event.pointerType==='touch') return;
+    hovering = false;
+    syncCycle();
+  };
+  diagram.addEventListener('focusout',()=>{
+    keyboardFocus = false;
+    syncCycle();
+  });
+
   connectBrain();
-  restoreSelection();
+  activate(0);
   const resizeBrain = new ResizeObserver(connectBrain);
   [diagram,...options].forEach(el=>resizeBrain.observe(el));
+  new IntersectionObserver(entries=>{
+    visible = entries[entries.length-1].isIntersecting;
+    syncCycle();
+  }).observe(diagram);
+  document.addEventListener('visibilitychange',syncCycle);
+  reducedMotion.addEventListener('change',syncCycle);
 </script>
 </body>
 </html>
