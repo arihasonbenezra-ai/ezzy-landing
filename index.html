@@ -39,7 +39,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="home.css?v=1fafce01">
+  <link rel="stylesheet" href="home.css?v=2510121f">
   <link rel="stylesheet" href="face.css">
 </head>
 <body>
@@ -53,7 +53,7 @@
     <div>
       <p class="label">Your personal AI career coach</p>
       <h1>You’re more than your resume.</h1>
-      <p class="intro">Ezzy gets to know your experience, uncovers strengths you may have missed and helps you find and prepare for roles that fit.</p>
+      <p class="intro">Ezzy helps you spot strengths you’ve overlooked and put them to work in your job search.</p>
       <div class="actions"><a class="button coral" href="https://app.meetezzy.com">Get started free <svg class="cta-arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="text-cta" href="#how">How it works <svg class="cta-arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a></div>
     </div>
 
@@ -95,30 +95,31 @@
       </div>
     </div>
   </section>
-  <section class="wrap product-story" id="features">
-    <div class="product-heading"><div><p class="label">Your next move, in view</p><h2>See what you can do with Ezzy.</h2></div><p>Find your fit, tell your story and prepare for the conversation.</p></div>
-    <div class="product-tabs" role="tablist" aria-label="Explore Ezzy">
-      <button role="tab" id="tab-jobs" aria-controls="panel-jobs" aria-selected="true">Find your fit</button>
-      <button role="tab" id="tab-resume" aria-controls="panel-resume" aria-selected="false" tabindex="-1">Sharpen your resume</button>
-      <button role="tab" id="tab-interview" aria-controls="panel-interview" aria-selected="false" tabindex="-1">Practice your answers</button>
+  <section class="product-story" id="features">
+    <div class="wrap">
+      <h2 id="how">How Ezzy helps</h2>
+      <div class="product-tabs" role="tablist" aria-label="Explore Ezzy">
+        <button role="tab" id="tab-jobs" aria-controls="panel-jobs" aria-selected="true">Find your fit</button>
+        <button role="tab" id="tab-resume" aria-controls="panel-resume" aria-selected="false" tabindex="-1">Sharpen your resume</button>
+        <button role="tab" id="tab-interview" aria-controls="panel-interview" aria-selected="false" tabindex="-1">Practice your answers</button>
+      </div>
+      <div class="product-panel" role="tabpanel" id="panel-jobs" aria-labelledby="tab-jobs">
+        <div><svg data-face="curious" viewBox="0 0 32 32" aria-hidden="true"></svg><h3>Is this role a good fit?</h3><p>Share a job posting. Ezzy shows which requirements you meet and where you need a stronger example.</p></div>
+        <div class="product-example"><div class="example-bar">Check my fit <span>Illustrative example</span></div><h4>Training specialist</h4><dl><dt>Design and deliver employee training</dt><dd class="supported">Supported by your experience</dd><dd>Designed an onboarding program and trained six new hires.</dd><dt>Measure training effectiveness</dt><dd>Needs a stronger example</dd><dd>What changed for the team after the training?</dd></dl></div>
+      </div>
+      <div class="product-panel" role="tabpanel" id="panel-resume" aria-labelledby="tab-resume" hidden>
+        <div><svg data-face="thinking" viewBox="0 0 32 32" aria-hidden="true"></svg><h3>What’s missing from my resume?</h3><p>Ezzy asks about the work behind each bullet, then suggests edits you can review.</p></div>
+        <div class="product-example"><div class="example-bar">Resume review <span>Illustrative example</span></div><h4>Make ownership clear</h4><small>Your original bullet</small><p class="original-bullet">Helped with onboarding.</p><small>After confirming your role</small><p class="edited-bullet">Designed the onboarding program and trained six new hires.</p><p>The new version shows what you built and who you trained.</p></div>
+      </div>
+      <div class="product-panel" role="tabpanel" id="panel-interview" aria-labelledby="tab-interview" hidden>
+        <div><svg data-face="listening" viewBox="0 0 32 32" aria-hidden="true"></svg><h3>How do I tell my story?</h3><p>Practice out loud or type your answer. Ezzy points to what worked and what to try next.</p></div>
+        <div class="product-example"><div class="example-bar">Interview coaching <span>Illustrative example</span></div><h4>Tell me about a process you improved.</h4><p class="answer-example">“I redesigned onboarding. All six hires handled customer calls independently by week two.”</p><small>Coaching feedback</small><p>You’ve explained what changed. Add the problem you noticed first, then walk through the decisions you made.</p></div>
+      </div>
     </div>
-    <div class="product-panel" role="tabpanel" id="panel-jobs" aria-labelledby="tab-jobs">
-      <div><svg data-face="curious" viewBox="0 0 32 32" aria-hidden="true"></svg><h3>Look beyond the job title.</h3><p>Check a posting against your experience, including transferable skills. See the evidence behind each match and where you need a stronger example.</p><p class="supporting">Talk through the tradeoffs, then save the opportunity and track each application and interview round in My Career.</p></div>
-      <div class="product-example"><div class="example-bar">Check my fit <span>Illustrative example</span></div><h4>Training specialist</h4><dl><dt>Design and deliver employee training</dt><dd class="supported">Supported by your experience</dd><dd>Designed an onboarding program and trained six new hires.</dd><dt>Measure training effectiveness</dt><dd>Needs a stronger example</dd><dd>What changed for the team after the training?</dd></dl></div>
-    </div>
-    <div class="product-panel" role="tabpanel" id="panel-resume" aria-labelledby="tab-resume" hidden>
-      <div><svg data-face="thinking" viewBox="0 0 32 32" aria-hidden="true"></svg><h3>Give your experience its due.</h3><p>Get a full scorecard, prioritized edits and rewrites grounded in your work. Include a posting to check the requirements, or explore an accomplishment you left out.</p><p class="supporting">Review every suggested change. You choose which new accomplishments to save.</p></div>
-      <div class="product-example"><div class="example-bar">Resume review <span>Illustrative example</span></div><h4>Make ownership clear</h4><small>Your original bullet</small><p class="original-bullet">Helped with onboarding.</p><small>After confirming your role</small><p class="edited-bullet">Designed the onboarding program and trained six new hires.</p><p>The new version shows what you built and who you trained.</p></div>
-    </div>
-    <div class="product-panel" role="tabpanel" id="panel-interview" aria-labelledby="tab-interview" hidden>
-      <div><svg data-face="listening" viewBox="0 0 32 32" aria-hidden="true"></svg><h3>Find your words before it counts.</h3><p>Speak or type your answers in practice, STAR coaching and mock interviews. Get feedback tied to your own words, then return to your scorecards and past sessions.</p><p class="supporting">Prepare with company research and linked sources before you walk into the interview.</p></div>
-      <div class="product-example"><div class="example-bar">Interview coaching <span>Illustrative example</span></div><h4>Tell me about a process you improved.</h4><p class="answer-example">“I redesigned onboarding. All six hires handled customer calls independently by week two.”</p><small>Coaching feedback</small><p>You’ve explained what changed. Add the problem you noticed first, then walk through the decisions you made.</p></div>
-    </div>
-    <div class="start-strip" id="how"><span>Start with your resume</span><span>Choose a target role</span><span>Build on every session</span></div>
   </section>
   <section class="brain-section" id="career-brain">
     <div class="wrap brain-grid">
-      <div><p class="label">Introducing Career Brain</p><h2>A little smarter every time you talk.</h2><p>Every accomplishment you confirm, interview you practice and preference you save helps Ezzy understand your experience and what you want next.</p><p class="supporting">A confirmed accomplishment can strengthen future coaching and change the assessment of a saved role. Review and correct what’s saved in My Career.</p></div>
+      <div><p class="label">Career Brain</p><h2>What Ezzy remembers</h2><p>That onboarding program you built? Once you confirm it, Ezzy can use it to reassess a saved job or help you practice an interview answer.</p><p class="supporting">Review and correct what’s saved in My Career.</p></div>
       <div class="brain-visual">
         <svg class="connections" viewBox="0 0 480 340" preserveAspectRatio="none" aria-hidden="true"><g><path pathLength="100"/><path pathLength="100"/><path pathLength="100"/><path pathLength="100"/><path pathLength="100"/></g></svg>
         <svg class="brain-face" viewBox="0 0 32 32" aria-hidden="true"></svg>
@@ -140,25 +141,96 @@
     </div>
   </section>
   <section class="wrap" id="plans">
-    <p class="label">Pricing</p><h2>Start where you are.</h2>
+    <h2>Plans and pricing</h2>
     <div class="plans">
-      <div><h3>Free</h3><strong>$0</strong><p>Get to know Ezzy.</p><ul><li>One basic resume review with general feedback</li><li>Up to eight practice replies from Ezzy, including the opening question</li></ul><p class="plan-detail">Free limits don’t reset.</p><a class="button" href="https://app.meetezzy.com/">Get started free <svg class="cta-arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
-      <div><h3>Resume Review</h3><strong>$9.99 <span>one time</span></strong><p>One resume, reviewed in depth.</p><ul><li>Full recruiter-style review and scorecard</li><li>Prioritized edits and suggested rewrites grounded in your experience</li><li>Requirement-by-requirement analysis when you include a job posting</li><li>Skills and experience saved with supporting evidence</li></ul><a class="button" href="https://app.meetezzy.com/?choose=resume_review">Get a resume review <svg class="cta-arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
-      <div><h3>Career</h3><strong>$19.99 <span>a month</span></strong><p>Ongoing support for your search.</p><ul><li>Unlimited practice, STAR coaching and mock interviews with scorecards</li><li>Full resume reviews against your target roles</li><li>Company research with linked sources</li><li>Job matches and Check my fit</li><li>Conversations about career opportunities and tradeoffs</li><li>My Career, session history and application tracking</li></ul><p class="plan-detail">Start free. Your profile carries over.</p><a class="button" href="https://app.meetezzy.com/?choose=career">Choose Career <svg class="cta-arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+      <div>
+        <h3>Free</h3>
+        <strong>$0</strong>
+        <ul>
+          <li>One basic resume review</li>
+          <li>Up to eight practice replies from Ezzy, including the opening question</li>
+        </ul>
+        <p class="plan-detail">Free limits don’t reset.</p>
+        <a class="button" href="https://app.meetezzy.com/">Get started free <svg class="cta-arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+      </div>
+      <div>
+        <h3>Resume Review</h3>
+        <strong>$9.99 <span>one time</span></strong>
+        <ul>
+          <li>One full resume review and scorecard</li>
+          <li>Prioritized edits and rewrites</li>
+          <li>Job fit analysis with a posting</li>
+        </ul>
+        <a class="button" href="https://app.meetezzy.com/?choose=resume_review">Get a resume review <svg class="cta-arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+      </div>
+      <div>
+        <h3>Career</h3>
+        <strong>$19.99 <span>a month</span></strong>
+        <ul>
+          <li>Full resume reviews</li>
+          <li>Unlimited interview practice and mock interviews with scorecards</li>
+          <li>Job matches and company research</li>
+          <li>Application tracking in My Career</li>
+        </ul>
+        <a class="button" href="https://app.meetezzy.com/?choose=career">Choose Career <svg class="cta-arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+      </div>
     </div>
+    <details>
+      <summary>Compare all plan features</summary>
+      <div class="compare">
+        <div>
+          <h3>Free</h3>
+          <p>Get to know Ezzy.</p>
+          <ul>
+            <li>One basic resume review with general feedback</li>
+            <li>Up to eight practice replies from Ezzy, including the opening question</li>
+          </ul>
+          <p class="plan-detail">Free limits don’t reset.</p>
+        </div>
+        <div>
+          <h3>Resume Review</h3>
+          <p>One resume, reviewed in depth.</p>
+          <ul>
+            <li>Full recruiter-style review and scorecard</li>
+            <li>Prioritized edits and suggested rewrites grounded in your experience</li>
+            <li>Requirement-by-requirement analysis when you include a job posting</li>
+            <li>Skills and experience saved with supporting evidence</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Career</h3>
+          <p>Ongoing support for your search.</p>
+          <ul>
+            <li>Unlimited practice, STAR coaching and mock interviews with scorecards</li>
+            <li>Full resume reviews against your target roles</li>
+            <li>Company research with linked sources</li>
+            <li>Job matches and Check my fit</li>
+            <li>Conversations about career opportunities and tradeoffs</li>
+            <li>My Career, session history and application tracking</li>
+          </ul>
+          <p class="plan-detail">Start free. Your profile carries over.</p>
+        </div>
+      </div>
+    </details>
+    <details>
+      <summary>How can I check Ezzy’s advice?</summary>
+      <p>Resume quotes are checked against your document. Interview scores are computed from evidence in your answers. Company research includes sources so you can read further. Ezzy can still make mistakes, and you can review and correct the information it uses.</p>
+    </details>
   </section>
   <section class="why-story" id="founder">
     <div class="wrap split">
       <div><p class="label">Why Ezzy exists</p><h2>Good experience deserves to be understood.</h2></div>
-      <div><p>I built Ezzy after a decade in recruiting at Spotify, Zocdoc and Warner Music Group. I saw capable people struggle to explain the work they’d done, especially when it mattered most.</p><p>A resume rarely tells the whole story. Sometimes the strongest example comes out in a follow-up question. I wanted more people to have someone who asks that question, remembers the answer and helps them see where it could take them.</p><p class="founder-signature"><span class="founder-portrait"><img src="ari.jpg?v=2" alt="" width="72" height="72" loading="lazy"></span>Ari B. - Founder, Meet Ezzy</p>
-      <h3>Advice you can check</h3><p>Resume quotes are checked against your document. Interview scores are computed from evidence in your answers. Company research includes sources so you can read further. Ezzy can still make mistakes, and you can review and correct the information it uses.</p></div>
+      <div>
+        <p>I built Ezzy after a decade in recruiting at Spotify, Zocdoc and Warner Music Group. I saw capable people struggle to explain the work they’d done, especially when it mattered most.</p>
+        <p>A resume rarely tells the whole story. Sometimes the strongest example comes out in a follow-up question. I wanted more people to have someone who asks that question, remembers the answer and helps them see where it could take them.</p>
+        <p class="founder-signature"><span class="founder-portrait"><img src="ari.jpg?v=2" alt="" width="72" height="72" loading="lazy"></span>Ari B. - Founder, Meet Ezzy</p>
+      </div>
     </div>
   </section>
   <section class="close">
     <div class="wrap">
       <svg class="closing-face" data-face="encouraging" viewBox="0 0 32 32" aria-hidden="true"></svg>
       <h2>Let’s discover what you’re capable of.</h2>
-      <p>Get to know Ezzy. Let her get to know you.</p>
       <a class="button" href="https://app.meetezzy.com">Get started free <svg class="cta-arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
     </div>
   </section>

@@ -63,6 +63,31 @@ test('The coaching example and signup links work across screen sizes', async t =
 
 });
 
+test('The feature link, expandable plan details and founder story work on desktop and mobile',async t=>{
+  const page = await homepage(t,{reducedMotion:'reduce'});
+  for (const width of [1440,801,390,320]) {
+    await page.setViewportSize({width,height:844});
+    await page.goto('https://ezzy.test/');
+    await page.getByRole('link',{name:'How it works'}).click();
+    assert.equal(new URL(page.url()).hash,'#how');
+    assert.ok(Math.abs(await page.locator('#features').evaluate(el=>el.getBoundingClientRect().top))<2);
+    await page.getByRole('link',{name:'Pricing'}).click();
+    const comparison = page.locator('#plans .compare');
+    const advice = page.locator('#plans details > p');
+    assert.ok(await comparison.isHidden());
+    assert.ok(await advice.isHidden());
+    assert.ok(await page.locator('.plans .plan-detail').isVisible());
+    await page.getByText('Compare all plan features',{exact:true}).press('Enter');
+    assert.ok(await comparison.isVisible());
+    assert.deepEqual(await comparison.locator('h3').allTextContents(),['Free','Resume Review','Career']);
+    await page.getByText('How can I check Ezzy’s advice?',{exact:true}).click();
+    assert.ok(await advice.isVisible());
+    assert.equal(await page.evaluate(()=>document.body.scrollWidth),width);
+    assert.match(await page.locator('#founder').innerText(),/I wanted more people to have someone who asks that question/);
+    assert.equal(await page.locator('.founder-signature').innerText(),'Ari B. - Founder, Meet Ezzy');
+  }
+});
+
 async function brainPage(t, mobile=false){
   const page = await homepage(t, {
     viewport:mobile ? {width:390,height:844} : {width:1440,height:900},
@@ -123,8 +148,14 @@ test('Career Brain rotates one category at a time, pausing offscreen and for red
   await checkBrain(page,0);
   await page.clock.runFor(1);
   await checkBrain(page,1);
+  // Let Chrome deliver the change event before advancing the simulated clock.
+  await page.evaluate(()=>{
+    window.motionChanged = new Promise(resolve=>{
+      matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change',()=>resolve(),{once:true});
+    });
+  });
   await page.emulateMedia({reducedMotion:'reduce'});
-  await page.waitForFunction(()=>matchMedia('(prefers-reduced-motion: reduce)').matches);
+  await page.evaluate(()=>window.motionChanged);
   await page.clock.runFor(8500);
   await checkBrain(page,1,false);
   await page.getByRole('button',{name:'Your preferences'}).click();
